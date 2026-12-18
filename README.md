@@ -1,6 +1,6 @@
 <h2> hi, i'm shashwat mishra!</h2>
 
- :love_letter: [shwat.tech](https://shwat.tech)
+ :love_letter: [shashy.xyz](https://shashy.xyz)
 
 welcome to my corner of the internet :computer:
 
@@ -10,7 +10,7 @@ public:
     string name = "Shashwat";
     string role = "Software Engineer";
     string school = "University of Cincinnati";
-    vector<string> XPerience = {"2x SWE Intern @ Honeywell", "SWE Intern @ Possip"};
+    vector<string> XPerience = {"3x SWE Intern @ Honeywell", "SWE Intern @ Possip"};
     vector<string> hobbies = {"lego building", "collect digicams", "table tennis", "video games"};
 };
     
